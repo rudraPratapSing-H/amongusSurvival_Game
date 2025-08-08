@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vent Chase Game</title>
+  <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h1>🚨 Vent Chase</h1>
+<!-- Import cool font -->
+
+<div id="hud" style="
+  text-align: center;
+  font-size: 2vw;
+  color: #fff;
+  margin-bottom: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  border: 3px solid #ff2d55;
+  border-radius: 15px;
+  padding: 10px;
+  font-family: 'Orbitron', sans-serif;
+  box-shadow: 0 0 20px #ff2d55;
+">
+  <span id="tasksCounter">🧹 Tasks: 0</span> |
+  <span id="ventsCounter">🕳️ Vents: 0</span> |
+  <span id="timer">⏱️ Time: 0s</span>
+</div>
+
+
+<canvas id="gameCanvas" width="400" height="400"></canvas>
+<button id="formButton" onclick="window.location.href='https://forms.gle/YOUR_FORM_LINK'">📝 Proceed to Form</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
